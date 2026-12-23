@@ -6,7 +6,7 @@ Vespa Classic T5 ($VCT5) is a community-driven token inspired by the iconic 5-tr
 ## Token Details
 - **Token Name:** VESPA CLASSIC T5
 - **Ticker:** $VCT5
-- **Network:** Solana
+- **Network:** Solana/Ton
 - **Theme:** Automotive / Classic / Meme
 - **Status:** Community Fair Launch
 
