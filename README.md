@@ -12,7 +12,7 @@ Vespa Classic T5 ($VCT5) is a community-driven token inspired by the iconic 5-tr
 
 ## Community & Socials
 - **X (Twitter):** https://x.com/LangAkak
-- **Telegram Channel:** https://t.me/generateearningsairdrop
+- 
 - **Telegram Admin:** https://t.me/MasSam39
 
 ## About Vespa T5
